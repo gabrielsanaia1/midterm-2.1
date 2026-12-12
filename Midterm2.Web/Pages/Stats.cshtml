@@ -1,0 +1,24 @@
+@page
+@model Midterm2.Web.Pages.StatsModel
+<h1>Stats</h1>
+<p>Total books: @Model.TotalBooks</p>
+<p>Average price: @Model.AveragePrice.ToString("F2")</p>
+@if (Model.Oldest is not null && Model.Newest is not null)
+{
+    <p>Oldest: @Model.Oldest.Title (@Model.Oldest.Year)</p>
+    <p>Newest: @Model.Newest.Title (@Model.Newest.Year)</p>
+}
+else
+{
+    <p>No books available.</p>
+}
+<h2>By author</h2>
+<table>
+    <thead><tr><th>Author</th><th>Count</th></tr></thead>
+    <tbody>
+    @foreach (var item in Model.ByAuthor)
+    {
+        <tr><td>@item.Author</td><td>@item.Count</td></tr>
+    }
+    </tbody>
+</table>

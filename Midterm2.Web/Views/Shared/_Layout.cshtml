@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Library catalog</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; padding: 0 16px; }
+        nav { padding: 12px 0; border-bottom: 1px solid #ddd; }
+        nav a { margin-right: 20px; } table { border-collapse: collapse; width: 100%; }
+        td, th { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+        input, button { padding: 6px; } .field { margin: 12px 0; }
+        .field label { display: block; } .field-validation-error, .validation-summary-errors { color: #b00020; }
+        .message { background: #e7f4e8; padding: 10px; } a { color: #174d80; }
+    </style>
+</head>
+<body>
+    <nav><a asp-controller="Books" asp-action="Index">Books</a><a asp-page="/Stats">Stats</a></nav>
+    <main>@RenderBody()</main>
+</body>
+</html>

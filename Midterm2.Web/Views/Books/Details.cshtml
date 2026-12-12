@@ -1,0 +1,10 @@
+@model Book
+<h1>Book details</h1>
+<dl>
+    <dt>Id</dt><dd>@Model.Id</dd>
+    <dt>Title</dt><dd>@Model.Title</dd>
+    <dt>Author</dt><dd>@Model.Author</dd>
+    <dt>Year</dt><dd>@Model.Year</dd>
+    <dt>Price</dt><dd>@Model.Price.ToString("F2")</dd>
+</dl>
+<a asp-action="Index">Back to books</a>

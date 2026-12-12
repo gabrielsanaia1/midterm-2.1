@@ -1,0 +1,11 @@
+@model Book
+<h1>Add book</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All"></div>
+    <div class="field"><label asp-for="Title"></label><input asp-for="Title" /><span asp-validation-for="Title"></span></div>
+    <div class="field"><label asp-for="Author"></label><input asp-for="Author" /><span asp-validation-for="Author"></span></div>
+    <div class="field"><label asp-for="Year"></label><input asp-for="Year" /><span asp-validation-for="Year"></span></div>
+    <div class="field"><label asp-for="Price"></label><input asp-for="Price" step="0.01" /><span asp-validation-for="Price"></span></div>
+    <button type="submit">Save</button>
+</form>
+<p><a asp-action="Index">Back to books</a></p>
